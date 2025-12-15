@@ -1,0 +1,634 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "hamzah@gmail.com",
+      "username": "Hamza",
+      "password_hash": "pbkdf2:sha256:100000$c48fa129aa534514ee0d50a1fb87df9d$4ddef68262dec8eccba0763c04bd2f3af55738fa9fcc755743fe3aeccaf3679b",
+      "created_at": "2025-12-12T14:39:02.976915"
+    },
+    {
+      "id": 2,
+      "email": "haza@gmail.com",
+      "username": "Haza",
+      "password_hash": "pbkdf2:sha256:100000$fec2d68de21cca8fc84d5ff148f39b11$7314ba4598d4d998846640dfe27c5ab486060942c9dff0364cf487817eb2424d",
+      "created_at": "2025-12-12T14:40:28.722887",
+      "history": [
+        {
+          "matchId": "MEM-LAC-1765798730120631000",
+          "teamA": {
+            "id": "15",
+            "name": "Memphis Grizzlies",
+            "abbr": "MEM",
+            "logo": "https://cdn.nba.com/logos/nba/1610612763/primary/L/logo.svg",
+            "color": "#5D76A9"
+          },
+          "teamB": {
+            "id": "13",
+            "name": "LA Clippers",
+            "abbr": "LAC",
+            "logo": "https://cdn.nba.com/logos/nba/1610612746/primary/L/logo.svg",
+            "color": "#C8102E"
+          },
+          "winner": "MEM",
+          "confidence": 84.0,
+          "scoreA": 125,
+          "scoreB": 94,
+          "totalPoints": 219.0,
+          "bettingAnalysis": {
+            "riskLevel": "Secure",
+            "overUnder": "Neutral"
+          },
+          "statsA": {
+            "pts": 126.0,
+            "reb": 49.0,
+            "ast": 32.0,
+            "fg_pct": 46.5,
+            "fg3_pct": 46.300000000000004,
+            "plus_minus": -4.0
+          },
+          "statsB": {
+            "pts": 113.0,
+            "reb": 28.0,
+            "ast": 25.0,
+            "fg_pct": 50.0,
+            "fg3_pct": 36.8,
+            "plus_minus": -2.0
+          },
+          "injuries": {
+            "teamA": [
+              {
+                "id": 565,
+                "name": "Javon Small",
+                "status": "OUT",
+                "pts_avg": 4.3
+              },
+              {
+                "id": 354,
+                "name": "Zach Edey",
+                "status": "OUT",
+                "pts_avg": 13.8
+              },
+              {
+                "id": 599,
+                "name": "John Konchar",
+                "status": "OUT",
+                "pts_avg": 3.1
+              }
+            ],
+            "teamB": [
+              {
+                "id": 694,
+                "name": "Bradley Beal",
+                "status": "OUT",
+                "pts_avg": 8.2
+              },
+              {
+                "id": 215,
+                "name": "Chris Paul",
+                "status": "OUT",
+                "pts_avg": 2.9
+              },
+              {
+                "id": 265,
+                "name": "James Harden",
+                "status": "OUT",
+                "pts_avg": 26.5
+              },
+              {
+                "id": 559,
+                "name": "Nicolas Batum",
+                "status": "OUT",
+                "pts_avg": 4.5
+              }
+            ]
+          },
+          "impactA": 1.8,
+          "impactB": 18.8,
+          "timestamp": "2025-12-15T11:38:50.120654"
+        },
+        {
+          "matchId": "SAS-NYK-1765798709524991000",
+          "teamA": {
+            "id": "27",
+            "name": "San Antonio Spurs",
+            "abbr": "SAS",
+            "logo": "https://cdn.nba.com/logos/nba/1610612759/primary/L/logo.svg",
+            "color": "#C4CED4"
+          },
+          "teamB": {
+            "id": "20",
+            "name": "New York Knicks",
+            "abbr": "NYK",
+            "logo": "https://cdn.nba.com/logos/nba/1610612752/primary/L/logo.svg",
+            "color": "#006BB6"
+          },
+          "winner": "NYK",
+          "confidence": 92.8,
+          "scoreA": 110,
+          "scoreB": 133,
+          "totalPoints": 243.5,
+          "bettingAnalysis": {
+            "riskLevel": "Secure",
+            "overUnder": "Lean OVER"
+          },
+          "statsA": {
+            "pts": 111.0,
+            "reb": 52.0,
+            "ast": 21.0,
+            "fg_pct": 41.099999999999994,
+            "fg3_pct": 31.0,
+            "plus_minus": 2.0
+          },
+          "statsB": {
+            "pts": 132.0,
+            "reb": 41.0,
+            "ast": 28.0,
+            "fg_pct": 60.699999999999996,
+            "fg3_pct": 35.0,
+            "plus_minus": 12.0
+          },
+          "injuries": {
+            "teamA": [],
+            "teamB": []
+          },
+          "impactA": 0.0,
+          "impactB": 0.0,
+          "timestamp": "2025-12-15T11:38:29.525845"
+        },
+        {
+          "matchId": "DAL-UTA-1765723975929960000",
+          "teamA": {
+            "id": "7",
+            "name": "Dallas Mavericks",
+            "abbr": "DAL",
+            "logo": "https://cdn.nba.com/logos/nba/1610612742/primary/L/logo.svg",
+            "color": "#00538C"
+          },
+          "teamB": {
+            "id": "29",
+            "name": "Utah Jazz",
+            "abbr": "UTA",
+            "logo": "https://cdn.nba.com/logos/nba/1610612762/primary/L/logo.svg",
+            "color": "#002B5C"
+          },
+          "winner": "UTA",
+          "confidence": 84.3,
+          "scoreA": 119,
+          "scoreB": 132,
+          "totalPoints": 250.6,
+          "bettingAnalysis": {
+            "riskLevel": "Secure",
+            "overUnder": "Lean OVER"
+          },
+          "statsA": {
+            "pts": 119.0,
+            "reb": 40.0,
+            "ast": 33.0,
+            "fg_pct": 48.9,
+            "fg3_pct": 33.300000000000004,
+            "plus_minus": 8.0
+          },
+          "statsB": {
+            "pts": 130.0,
+            "reb": 58.0,
+            "ast": 33.0,
+            "fg_pct": 46.2,
+            "fg3_pct": 36.199999999999996,
+            "plus_minus": 4.0
+          },
+          "injuries": {
+            "teamA": [
+              {
+                "id": 455,
+                "name": "Brandon Williams",
+                "status": "OUT",
+                "pts_avg": 10.4
+              }
+            ],
+            "teamB": []
+          },
+          "impactA": 0.0,
+          "impactB": 0.0,
+          "timestamp": "2025-12-14T14:52:55.930594"
+        },
+        {
+          "matchId": "BKN-DAL-1765559962074343000",
+          "teamA": {
+            "id": "3",
+            "name": "Brooklyn Nets",
+            "abbr": "BKN",
+            "logo": "https://cdn.nba.com/logos/nba/1610612751/primary/L/logo.svg",
+            "color": "#000000"
+          },
+          "teamB": {
+            "id": "7",
+            "name": "Dallas Mavericks",
+            "abbr": "DAL",
+            "logo": "https://cdn.nba.com/logos/nba/1610612742/primary/L/logo.svg",
+            "color": "#00538C"
+          },
+          "winner": "DAL",
+          "confidence": 80.5,
+          "scoreA": 119,
+          "scoreB": 124,
+          "totalPoints": 242.8,
+          "bettingAnalysis": {
+            "riskLevel": "Secure",
+            "overUnder": "Lean OVER"
+          },
+          "statsA": {
+            "pts": 119.0,
+            "reb": 45.0,
+            "ast": 36.0,
+            "fg_pct": 52.800000000000004,
+            "fg3_pct": 40.0,
+            "plus_minus": 18.0
+          },
+          "statsB": {
+            "pts": 122.0,
+            "reb": 31.0,
+            "ast": 22.0,
+            "fg_pct": 59.8,
+            "fg3_pct": 36.8,
+            "plus_minus": 13.0
+          },
+          "injuries": {
+            "teamA": [],
+            "teamB": [
+              {
+                "id": 471,
+                "name": "Daniel Gafford",
+                "status": "OUT",
+                "pts_avg": 8.9
+              },
+              {
+                "id": 716,
+                "name": "Dereck Lively II",
+                "status": "OUT",
+                "pts_avg": 4.3
+              }
+            ]
+          },
+          "impactA": 0.0,
+          "impactB": 0.2,
+          "timestamp": "2025-12-12T17:19:22.074360"
+        },
+        {
+          "matchId": "NYK-ORL-1765559753038780000",
+          "teamA": {
+            "id": "20",
+            "name": "New York Knicks",
+            "abbr": "NYK",
+            "logo": "https://cdn.nba.com/logos/nba/1610612752/primary/L/logo.svg",
+            "color": "#006BB6"
+          },
+          "teamB": {
+            "id": "22",
+            "name": "Orlando Magic",
+            "abbr": "ORL",
+            "logo": "https://cdn.nba.com/logos/nba/1610612753/primary/L/logo.svg",
+            "color": "#0077C0"
+          },
+          "winner": "ORL",
+          "confidence": 68.3,
+          "scoreA": 117,
+          "scoreB": 118,
+          "totalPoints": 235.6,
+          "bettingAnalysis": {
+            "riskLevel": "Secure",
+            "overUnder": "Lean OVER"
+          },
+          "statsA": {
+            "pts": 117.0,
+            "reb": 48.0,
+            "ast": 19.0,
+            "fg_pct": 52.5,
+            "fg3_pct": 45.7,
+            "plus_minus": 16.0
+          },
+          "statsB": {
+            "pts": 117.0,
+            "reb": 47.0,
+            "ast": 30.0,
+            "fg_pct": 50.6,
+            "fg3_pct": 46.9,
+            "plus_minus": 9.0
+          },
+          "injuries": {
+            "teamA": [],
+            "teamB": []
+          },
+          "impactA": 0.0,
+          "impactB": 0.0,
+          "timestamp": "2025-12-12T17:15:53.038797"
+        },
+        {
+          "matchId": "BKN-DAL-1765558894245582000",
+          "teamA": {
+            "id": "3",
+            "name": "Brooklyn Nets",
+            "abbr": "BKN",
+            "logo": "https://cdn.nba.com/logos/nba/1610612751/primary/L/logo.svg",
+            "color": "#000000"
+          },
+          "teamB": {
+            "id": "7",
+            "name": "Dallas Mavericks",
+            "abbr": "DAL",
+            "logo": "https://cdn.nba.com/logos/nba/1610612742/primary/L/logo.svg",
+            "color": "#00538C"
+          },
+          "winner": "DAL",
+          "confidence": 80.5,
+          "scoreA": 119,
+          "scoreB": 124,
+          "totalPoints": 242.8,
+          "bettingAnalysis": {
+            "riskLevel": "Secure",
+            "overUnder": "Lean OVER"
+          },
+          "statsA": {
+            "pts": 119.0,
+            "reb": 45.0,
+            "ast": 36.0,
+            "fg_pct": 52.800000000000004,
+            "fg3_pct": 40.0,
+            "plus_minus": 18.0
+          },
+          "statsB": {
+            "pts": 122.0,
+            "reb": 31.0,
+            "ast": 22.0,
+            "fg_pct": 59.8,
+            "fg3_pct": 36.8,
+            "plus_minus": 13.0
+          },
+          "injuries": {
+            "teamA": [],
+            "teamB": [
+              {
+                "id": 471,
+                "name": "Daniel Gafford",
+                "status": "OUT",
+                "pts_avg": 8.9
+              },
+              {
+                "id": 716,
+                "name": "Dereck Lively II",
+                "status": "OUT",
+                "pts_avg": 4.3
+              }
+            ]
+          },
+          "impactA": 0.0,
+          "impactB": 0.2,
+          "timestamp": "2025-12-12T17:01:34.245598"
+        },
+        {
+          "matchId": "CHI-CHA-1765558859309055000",
+          "teamA": {
+            "id": "5",
+            "name": "Chicago Bulls",
+            "abbr": "CHI",
+            "logo": "https://cdn.nba.com/logos/nba/1610612741/primary/L/logo.svg",
+            "color": "#CE1141"
+          },
+          "teamB": {
+            "id": "4",
+            "name": "Charlotte Hornets",
+            "abbr": "CHA",
+            "logo": "https://cdn.nba.com/logos/nba/1610612766/primary/L/logo.svg",
+            "color": "#1D1160"
+          },
+          "winner": "CHA",
+          "confidence": 85.3,
+          "scoreA": 91,
+          "scoreB": 106,
+          "totalPoints": 196.5,
+          "bettingAnalysis": {
+            "riskLevel": "Secure",
+            "overUnder": "Lean UNDER"
+          },
+          "statsA": {
+            "pts": 91.0,
+            "reb": 38.0,
+            "ast": 24.0,
+            "fg_pct": 36.0,
+            "fg3_pct": 27.500000000000004,
+            "plus_minus": -32.0
+          },
+          "statsB": {
+            "pts": 106.0,
+            "reb": 47.0,
+            "ast": 24.0,
+            "fg_pct": 44.7,
+            "fg3_pct": 30.4,
+            "plus_minus": -9.0
+          },
+          "injuries": {
+            "teamA": [
+              {
+                "id": 710,
+                "name": "Ayo Dosunmu",
+                "status": "OUT",
+                "pts_avg": 15.8
+              },
+              {
+                "id": 482,
+                "name": "Isaac Okoro",
+                "status": "OUT",
+                "pts_avg": 8.2
+              },
+              {
+                "id": 446,
+                "name": "Kevin Huerter",
+                "status": "OUT",
+                "pts_avg": 11.9
+              },
+              {
+                "id": 713,
+                "name": "Noa Essengue",
+                "status": "OUT",
+                "pts_avg": 0.0
+              },
+              {
+                "id": 485,
+                "name": "Zach Collins",
+                "status": "OUT",
+                "pts_avg": 8.0
+              }
+            ],
+            "teamB": []
+          },
+          "impactA": 0.0,
+          "impactB": 0.0,
+          "timestamp": "2025-12-12T17:00:59.309069"
+        },
+        {
+          "matchId": "ATL-BOS-1765558842317710000",
+          "teamA": {
+            "id": "1",
+            "name": "Atlanta Hawks",
+            "abbr": "ATL",
+            "logo": "https://cdn.nba.com/logos/nba/1610612737/primary/L/logo.svg",
+            "color": "#E03A3E"
+          },
+          "teamB": {
+            "id": "2",
+            "name": "Boston Celtics",
+            "abbr": "BOS",
+            "logo": "https://cdn.nba.com/logos/nba/1610612738/primary/L/logo.svg",
+            "color": "#007A33"
+          },
+          "winner": "ATL",
+          "confidence": 94.4,
+          "scoreA": 130,
+          "scoreB": 100,
+          "totalPoints": 229.8,
+          "bettingAnalysis": {
+            "riskLevel": "Secure",
+            "overUnder": "Lean OVER"
+          },
+          "statsA": {
+            "pts": 131.0,
+            "reb": 45.0,
+            "ast": 36.0,
+            "fg_pct": 53.1,
+            "fg3_pct": 33.300000000000004,
+            "plus_minus": 15.0
+          },
+          "statsB": {
+            "pts": 101.0,
+            "reb": 39.0,
+            "ast": 18.0,
+            "fg_pct": 38.6,
+            "fg3_pct": 28.599999999999998,
+            "plus_minus": -15.0
+          },
+          "injuries": {
+            "teamA": [],
+            "teamB": [
+              {
+                "id": 120,
+                "name": "Derrick White",
+                "status": "OUT",
+                "pts_avg": 17.0
+              }
+            ]
+          },
+          "impactA": 0.0,
+          "impactB": 0.0,
+          "timestamp": "2025-12-12T17:00:42.317754"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "email": "alabbashusamuldeen@gmail.com",
+      "username": "abbas.alj",
+      "password_hash": "pbkdf2:sha256:100000$0ca96e3743c246b9380eee213cfae6e4$6e8daa191a4475090bc3cb885fa47adc4b3eb2d3f588afc0c92c0896cad7d76a",
+      "created_at": "2025-12-12T17:42:44.038628",
+      "history": [
+        {
+          "matchId": "MIN-GSW-1765561419686259000",
+          "teamA": {
+            "id": "18",
+            "name": "Minnesota Timberwolves",
+            "abbr": "MIN",
+            "logo": "https://cdn.nba.com/logos/nba/1610612750/primary/L/logo.svg",
+            "color": "#0C2340"
+          },
+          "teamB": {
+            "id": "10",
+            "name": "Golden State Warriors",
+            "abbr": "GSW",
+            "logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
+            "color": "#1D428A"
+          },
+          "winner": "GSW",
+          "confidence": 90.4,
+          "scoreA": 105,
+          "scoreB": 123,
+          "totalPoints": 228.0,
+          "bettingAnalysis": {
+            "riskLevel": "Secure",
+            "overUnder": "Lean OVER"
+          },
+          "statsA": {
+            "pts": 105.0,
+            "reb": 46.0,
+            "ast": 26.0,
+            "fg_pct": 47.0,
+            "fg3_pct": 26.200000000000003,
+            "plus_minus": -3.0
+          },
+          "statsB": {
+            "pts": 123.0,
+            "reb": 51.0,
+            "ast": 27.0,
+            "fg_pct": 50.0,
+            "fg3_pct": 46.800000000000004,
+            "plus_minus": 32.0
+          },
+          "injuries": {
+            "teamA": [],
+            "teamB": []
+          },
+          "impactA": 0.0,
+          "impactB": 0.0,
+          "timestamp": "2025-12-12T17:43:39.686276"
+        },
+        {
+          "matchId": "MIN-GSW-1765561383433343000",
+          "teamA": {
+            "id": "18",
+            "name": "Minnesota Timberwolves",
+            "abbr": "MIN",
+            "logo": "https://cdn.nba.com/logos/nba/1610612750/primary/L/logo.svg",
+            "color": "#0C2340"
+          },
+          "teamB": {
+            "id": "10",
+            "name": "Golden State Warriors",
+            "abbr": "GSW",
+            "logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
+            "color": "#1D428A"
+          },
+          "winner": "GSW",
+          "confidence": 90.4,
+          "scoreA": 105,
+          "scoreB": 123,
+          "totalPoints": 228.0,
+          "bettingAnalysis": {
+            "riskLevel": "Secure",
+            "overUnder": "Lean OVER"
+          },
+          "statsA": {
+            "pts": 105.0,
+            "reb": 46.0,
+            "ast": 26.0,
+            "fg_pct": 47.0,
+            "fg3_pct": 26.200000000000003,
+            "plus_minus": -3.0
+          },
+          "statsB": {
+            "pts": 123.0,
+            "reb": 51.0,
+            "ast": 27.0,
+            "fg_pct": 50.0,
+            "fg3_pct": 46.800000000000004,
+            "plus_minus": 32.0
+          },
+          "injuries": {
+            "teamA": [],
+            "teamB": []
+          },
+          "impactA": 0.0,
+          "impactB": 0.0,
+          "timestamp": "2025-12-12T17:43:03.433364"
+        }
+      ]
+    }
+  ]
+}

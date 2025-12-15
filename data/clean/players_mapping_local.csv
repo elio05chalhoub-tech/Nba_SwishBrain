@@ -1,0 +1,643 @@
+player_local_id,player_name,normalized
+100,A. Drummond,a drummond
+101,A. Edwards,a edwards
+102,A. Horford,a horford
+103,A. Toohey,a toohey
+104,Ace Bailey,ace bailey
+105,Alex Sarr,alex sarr
+106,Austin Reaves,austin reaves
+107,B. Coulibaly,b coulibaly
+108,B. Ingram,b ingram
+109,B. McGowens,b mcgowens
+110,B. Podziemski,b podziemski
+111,C. Kispert,c kispert
+112,CJ McCollum,cj mccollum
+113,Cam Thomas,cam thomas
+114,D. Barlow,d barlow
+115,D. DiVincenzo,d divincenzo
+116,D. Green,d green
+117,D. Murray,d murray
+118,Deandre Ayton,deandre ayton
+119,Derik Queen,derik queen
+120,Derrick White,derrick white
+121,Doubt,doubt
+122,Egor Demin,egor demin
+123,G. Niang,g niang
+124,Gabe Vincent,gabe vincent
+125,H. Highsmith,h highsmith
+126,H. Jones,h jones
+127,I. Quickley,i quickley
+128,J. Brown,j brown
+129,J. Butler,j butler
+130,J. Champagnie,j champagnie
+131,J. Embiid,j embiid
+132,J. Fears,j fears
+133,J. Kuminga,j kuminga
+134,J. McDaniels,j mcdaniels
+135,J. Nurkic,j nurkic
+136,J. Poeltl,j poeltl
+137,J. Poole,j poole
+138,J. Tatum,j tatum
+139,J. Walter,j walter
+140,Jordan Walsh,jordan walsh
+141,Julius Randle,julius randle
+142,K. George,k george
+143,K. Matkovic,k matkovic
+144,K. Middleton,k middleton
+145,K. Oubre,k oubre
+146,Kevin Love,kevin love
+147,L. Doncic,l doncic
+148,L. Markkanen,l markkanen
+149,LeBron James,lebron james
+150,M. Porter,m porter
+151,M. Smart,m smart
+152,Marvin Bagley,marvin bagley
+153,Moses Moody,moses moody
+154,Neemias Queta,neemias queta
+155,Nic Claxton,nic claxton
+156,Noah Clowney,noah clowney
+157,OFS,ofs
+158,Out,out
+159,P. George,p george
+160,P. Pritchard,p pritchard
+161,Q. Grimes,q grimes
+162,Q. Post,q post
+163,Ques,ques
+164,RJ Barrett,rj barrett
+165,Rudy Gobert,rudy gobert
+166,Rui Hachimura,rui hachimura
+167,S. Barnes,s barnes
+168,S. Cooper,s cooper
+169,S. Curry,s curry
+170,S. Mamukelashvili,s mamukelashvili
+171,S. Mykhailiuk,s mykhailiuk
+172,Saddiq Bey,saddiq bey
+173,Sam Hauser,sam hauser
+174,T. Jackson-Davis,t jacksondavis
+175,T. Johnson,t johnson
+176,T. Mann,t mann
+177,T. Watford,t watford
+178,Trey Murphy,trey murphy
+179,Tyrese Maxey,tyrese maxey
+180,VJ Edgecombe,vj edgecombe
+181,W. Kessler,w kessler
+182,Will Richard,will richard
+183,Yves Missi,yves missi
+184,Z. Williamson,z williamson
+185,A. Caruso,a caruso
+186,A. Dosunmu,a dosunmu
+187,A. Gordon,a gordon
+188,A. Nembhard,a nembhard
+189,A. Nesmith,a nesmith
+190,A. Sengun,a sengun
+191,A. Thompson,a thompson
+192,A. Wiggins,a wiggins
+193,AJ Green,aj green
+194,Ajay Mitchell,ajay mitchell
+195,Amen Thompson,amen thompson
+196,Anthony Davis,anthony davis
+197,B. Beal,b beal
+198,B. Bogdanovic,b bogdanovic
+199,B. Clarke,b clarke
+200,B. Klintman,b klintman
+201,B. Mathurin,b mathurin
+202,B. Miller,b miller
+203,B. Sheppard,b sheppard
+204,B. Wesley,b wesley
+205,Bam Adebayo,bam adebayo
+206,C. Braun,c braun
+207,C. Cunningham,c cunningham
+208,C. Gillespie,c gillespie
+209,C. Johnson,c johnson
+210,C. Sexton,c sexton
+211,C. White,c white
+212,Cason Wallace,cason wallace
+213,Cedric Coward,cedric coward
+214,Chet Holmgren,chet holmgren
+215,Chris Paul,chris paul
+216,Cooper Flagg,cooper flagg
+217,D. Booker,d booker
+218,D. Clingan,d clingan
+219,D. Finney-Smith,d finneysmith
+220,D. Gafford,d gafford
+221,D. Garland,d garland
+222,D. Hunter,d hunter
+223,D. Jones,d jones
+224,D. Lillard,d lillard
+225,D. Lively,d lively
+226,D. Mitchell,d mitchell
+227,D. Robinson,d robinson
+228,D. Terry,d terry
+229,Dante Exum,dante exum
+230,De'Aaron Fox,deaaron fox
+231,Dean Wade,dean wade
+232,Deni Avdija,deni avdija
+233,Desmond Bane,desmond bane
+234,Devin Vassell,devin vassell
+235,Dillon Brooks,dillon brooks
+236,Dyson Daniels,dyson daniels
+237,Evan Mobley,evan mobley
+238,F. VanVleet,f vanvleet
+239,Franz Wagner,franz wagner
+240,G. Antetokounmpo,g antetokounmpo
+241,G. Williams,g williams
+242,Grayson Allen,grayson allen
+243,H. Barnes,h barnes
+244,I. Hartenstein,i hartenstein
+245,I. Livers,i livers
+246,I. Okoro,i okoro
+247,Ivica Zubac,ivica zubac
+248,J. Allen,j allen
+249,J. Green,j green
+250,J. Holiday,j holiday
+251,J. Johnson,j johnson
+252,J. McLaughlin,j mclaughlin
+253,J. Miller,j miller
+254,J. Small,j small
+255,J. Smith,j smith
+256,J. Strawther,j strawther
+257,J. Toppin,j toppin
+258,J. Williams,j williams
+259,Ja Morant,ja morant
+260,Jabari Smith,jabari smith
+261,Jalen Brunson,jalen brunson
+262,Jalen Duren,jalen duren
+263,Jalen Suggs,jalen suggs
+264,Jamal Murray,jamal murray
+265,James Harden,james harden
+266,Jarace Walker,jarace walker
+267,Jaren Jackson,jaren jackson
+268,Jay Huff,jay huff
+269,Jaylen Wells,jaylen wells
+270,Jaylon Tyson,jaylon tyson
+271,Jerami Grant,jerami grant
+272,Joel Embiid,joel embiid
+273,John Collins,john collins
+274,Josh Giddey,josh giddey
+275,Josh Green,josh green
+276,Josh Hart,josh hart
+277,Josh Okogie,josh okogie
+278,K. Huerter,k huerter
+279,K. Irving,k irving
+280,K. McCullar,k mccullar
+281,K. Murray,k murray
+282,K. Porzingis,k porzingis
+283,K. Towns,k towns
+284,Kam Jones,kam jones
+285,Kawhi Leonard,kawhi leonard
+286,Kevin Durant,kevin durant
+287,Kevin Porter,kevin porter
+288,Kon Knueppel,kon knueppel
+289,Kris Dunn,kris dunn
+290,Kyle Kuzma,kyle kuzma
+291,L. Ball,l ball
+292,L. Dort,l dort
+293,L. Kornet,l kornet
+294,L. Nance,l nance
+295,L. Shamet,l shamet
+296,M. Sasser,m sasser
+297,M. Thybulle,m thybulle
+298,M. Wagner,m wagner
+299,Mark Williams,mark williams
+300,Matas Buzelis,matas buzelis
+301,Max Christie,max christie
+302,Max Strus,max strus
+303,Mikal Bridges,mikal bridges
+304,Miles Bridges,miles bridges
+305,Miles McBride,miles mcbride
+306,Myles Turner,myles turner
+307,N. Alexander-Walker,n alexanderwalker
+308,N. Durisic,n durisic
+309,N. Essengue,n essengue
+310,N. Powell,n powell
+311,N. Topic,n topic
+312,N. Vucevic,n vucevic
+313,Nikola Jokic,nikola jokic
+314,O. Agbaji,o agbaji
+315,O. Anunoby,o anunoby
+316,Obi Toppin,obi toppin
+317,P. Banchero,p banchero
+318,P. Connaughton,p connaughton
+319,P. Washington,p washington
+320,P. Williams,p williams
+321,Pascal Siakam,pascal siakam
+322,Peyton Watson,peyton watson
+323,Prob,prob
+324,Q. Jackson,q jackson
+325,R. Kalkbrenner,r kalkbrenner
+326,R. Williams,r williams
+327,Royce O'Neale,royce oneale
+328,Ryan Nembhard,ryan nembhard
+329,Ryan Rollins,ryan rollins
+330,S. Castle,s castle
+331,S. Gilgeous-Alexander,s gilgeousalexander
+332,S. Henderson,s henderson
+333,S. Jones,s jones
+334,S. Merrill,s merrill
+335,S. Pippen,s pippen
+336,Sidy Cissoko,sidy cissoko
+337,T. Camara,t camara
+338,T. Haliburton,t haliburton
+339,T. Herro,t herro
+340,T. Jones,t jones
+341,T. Prince,t prince
+342,T. Proctor,t proctor
+343,T. Rozier,t rozier
+344,T. Sorber,t sorber
+345,Tari Eason,tari eason
+346,Tobias Harris,tobias harris
+347,Trae Young,trae young
+348,Ty Jerome,ty jerome
+349,V. Wembanyama,v wembanyama
+350,V. Williams,v williams
+351,W. Carter,w carter
+352,Z. Collins,z collins
+353,Z. Risacher,z risacher
+354,Zach Edey,zach edey
+355,A. Green,a green
+356,Al Horford,al horford
+357,C. Whitmore,c whitmore
+358,D. Melton,d melton
+359,D. Sabonis,d sabonis
+360,D. Schroder,d schroder
+361,DeMar DeRozan,demar derozan
+362,Drew Eubanks,drew eubanks
+363,Jalen Johnson,jalen johnson
+364,Jamir Watkins,jamir watkins
+365,Keegan Murray,keegan murray
+366,N. Clowney,n clowney
+367,N. Dante,n dante
+368,Norman Powell,norman powell
+369,Pelle Larsson,pelle larsson
+370,R. Westbrook,r westbrook
+371,T. Vukcevic,t vukcevic
+372,T. Young,t young
+373,Terance Mann,terance mann
+374,Y. Missi,y missi
+375,Zach LaVine,zach lavine
+376,Jericho Sims,jericho sims
+377,Kel'el Ware,kelel ware
+378,O. Okongwu,o okongwu
+379,Bobi Klintman,bobi klintman
+380,Giannis Antetokounmpo,giannis antetokounmpo
+381,Taurean Prince,taurean prince
+382,A.J. Green,aj green
+383,Bilal Coulibaly,bilal coulibaly
+384,Corey Kispert,corey kispert
+385,Khris Middleton,khris middleton
+386,Tre Johnson,tre johnson
+387,Jacob Toppin,jacob toppin
+388,Cam Whitmore,cam whitmore
+389,N'Faly Dante,nfaly dante
+390,Tristan Vukcevic,tristan vukcevic
+391,Jahmir Young,jahmir young
+392,Derrick Jones Jr.,derrick jones jr
+393,Jordan Poole,jordan poole
+394,Zion Williamson,zion williamson
+395,D. Brooks,d brooks
+396,G. Mathews,g mathews
+397,M. Raynaud,m raynaud
+398,Devin Booker,devin booker
+399,Isaiah Livers,isaiah livers
+400,Domantas Sabonis,domantas sabonis
+401,Luka DončiÄ,luka doncia
+402,Donovan Mitchell,donovan mitchell
+403,Lauri Markkanen,lauri markkanen
+404,Victor Wembanyama,victor wembanyama
+405,Tyler Herro,tyler herro
+406,Coby White,coby white
+407,Alperen ÅengÃ¼n,alperen aenga14n
+408,Shaedon Sharpe,shaedon sharpe
+409,Paolo Banchero,paolo banchero
+410,Jimmy Butler,jimmy butler
+411,Kristaps PorziÅÄ£is,kristaps porziaais
+412,Aaron Gordon,aaron gordon
+413,Andrew Nembhard,andrew nembhard
+414,Payton Pritchard,payton pritchard
+415,Andrew Wiggins,andrew wiggins
+416,Jrue Holiday,jrue holiday
+417,Nikola VučeviÄ,nikola vucevia
+418,Jalen Williams,jalen williams
+419,Onyeka Okongwu,onyeka okongwu
+420,Jalen Green,jalen green
+421,Jaden McDaniels,jaden mcdaniels
+422,Aaron Nesmith,aaron nesmith
+423,Collin Sexton,collin sexton
+424,Jaime Jaquez Jr.,jaime jaquez jr
+425,Paul George,paul george
+426,Walker Kessler,walker kessler
+427,Donte DiVincenzo,donte divincenzo
+428,Malik Monk,malik monk
+429,Darius Garland,darius garland
+430,Naz Reid,naz reid
+431,Russell Westbrook,russell westbrook
+432,Anfernee Simons,anfernee simons
+433,Collin Gillespie,collin gillespie
+434,Aaron Wiggins,aaron wiggins
+435,Anthony Black,anthony black
+436,Reed Sheppard,reed sheppard
+437,Keldon Johnson,keldon johnson
+438,Isaiah Joe,isaiah joe
+439,Dylan Harper,dylan harper
+440,Santi Aldama,santi aldama
+441,Duncan Robinson,duncan robinson
+442,Naji Marshall,naji marshall
+443,Dennis SchrÃ¶der,dennis schrader
+444,Brandin Podziemski,brandin podziemski
+445,Tim Hardaway Jr.,tim hardaway jr
+446,Kevin Huerter,kevin huerter
+447,Ausar Thompson,ausar thompson
+448,D'Angelo Russell,dangelo russell
+449,Bobby Portis,bobby portis
+450,Cam Spencer,cam spencer
+451,Klay Thompson,klay thompson
+452,Julian Champagnie,julian champagnie
+453,Jock Landale,jock landale
+454,Tristan Da Silva,tristan da silva
+455,Brandon Williams,brandon williams
+456,Jordan Clarkson,jordan clarkson
+457,Jakob Poeltl,jakob poeltl
+458,Vit Krejci,vit krejci
+459,Jalen Smith,jalen smith
+460,Simone Fontecchio,simone fontecchio
+461,Davion Mitchell,davion mitchell
+462,Isaiah Stewart,isaiah stewart
+463,Gary Trent Jr.,gary trent jr
+464,Ziaire Williams,ziaire williams
+465,T.J. McConnell,tj mcconnell
+466,Landry Shamet,landry shamet
+467,Bogdan BogdanoviÄ,bogdan bogdanovia
+468,Caris LeVert,caris levert
+469,Jose Alvarado,jose alvarado
+470,Jake LaRavia,jake laravia
+471,Daniel Gafford,daniel gafford
+472,Brice Sensabaugh,brice sensabaugh
+473,Moussa DiabatÃ©,moussa diabata
+474,Daniss Jenkins,daniss jenkins
+475,Jordan Goodwin,jordan goodwin
+476,Jordan Miller,jordan miller
+477,Tolu Smith,tolu smith
+478,Aaron Holiday,aaron holiday
+479,Caleb Love,caleb love
+480,Ron Holland,ron holland
+481,Jusuf NurkiÄ,jusuf nurkia
+482,Isaac Okoro,isaac okoro
+483,Jonas ValančiÅ«nas,jonas valancianas
+484,Isaiah Jackson,isaiah jackson
+485,Zach Collins,zach collins
+486,Ryan Dunn,ryan dunn
+487,Tyrese Martin,tyrese martin
+488,Danny Wolf,danny wolf
+489,Isaiah Collier,isaiah collier
+490,Buddy Hield,buddy hield
+491,Jamaree Bouyea,jamaree bouyea
+492,Luke Kornet,luke kornet
+493,Precious Achiuwa,precious achiuwa
+494,Kyle Anderson,kyle anderson
+495,Andre Drummond,andre drummond
+496,Jared McCain,jared mccain
+497,Josh Minott,josh minott
+498,Maxime Raynaud,maxime raynaud
+499,Nikola JoviÄ,nikola jovia
+500,Patrick Williams,patrick williams
+501,Kentavious Caldwell-Pope,kentavious caldwellpope
+502,Luke Kennard,luke kennard
+503,Nae'Qwan Tomlin,naeqwan tomlin
+504,Cole Anthony,cole anthony
+505,Bryce McGowens,bryce mcgowens
+506,Kobe Sanders,kobe sanders
+507,Bruce Brown,bruce brown
+508,Seth Curry,seth curry
+509,Gradey Dick,gradey dick
+510,Paul Reed,paul reed
+511,Steven Adams,steven adams
+512,Bub Carrington,bub carrington
+513,Sion James,sion james
+514,Tidjane SalaÃ¼n,tidjane salaa14n
+515,Day'Ron Sharpe,dayron sharpe
+516,Goga Bitadze,goga bitadze
+517,Dalton Knecht,dalton knecht
+518,Drake Powell,drake powell
+519,Jevon Carter,jevon carter
+520,Dru Smith,dru smith
+521,Jeremy Sochan,jeremy sochan
+522,Jaden Hardy,jaden hardy
+523,Brook Lopez,brook lopez
+524,Mac McClung,mac mcclung
+525,Pat Spencer,pat spencer
+526,Justin Edwards,justin edwards
+527,Luka Garza,luka garza
+528,Jahmai Mashack,jahmai mashack
+529,Doug McDermott,doug mcdermott
+530,Blake Wesley,blake wesley
+531,Mouhamed Gueye,mouhamed gueye
+532,Alex Caruso,alex caruso
+533,Jamal Shead,jamal shead
+534,Jett Howard,jett howard
+535,Kris Murray,kris murray
+536,Tyrese Proctor,tyrese proctor
+537,Robert Williams,robert williams
+538,Lonzo Ball,lonzo ball
+539,Mike Conley,mike conley
+540,Jordan Hawkins,jordan hawkins
+541,Jaxson Hayes,jaxson hayes
+542,Keon Ellis,keon ellis
+543,Ben Saraf,ben saraf
+544,Jalen Wilson,jalen wilson
+545,Karlo MatkoviÄ,karlo matkovia
+546,Terrence Shannon Jr.,terrence shannon jr
+547,Kenrich Williams,kenrich williams
+548,Micah Peavy,micah peavy
+549,Matisse Thybulle,matisse thybulle
+550,Tony Bradley,tony bradley
+551,RayJ Dennis,rayj dennis
+552,KJ Simpson,kj simpson
+553,Trey Alexander,trey alexander
+554,Jaylen Clark,jaylen clark
+555,Oso Ighodaro,oso ighodaro
+556,Jeremiah Robinson-Earl,jeremiah robinsonearl
+557,Jarred Vanderbilt,jarred vanderbilt
+558,Jabari Walker,jabari walker
+559,Nicolas Batum,nicolas batum
+560,DeAndre Jordan,deandre jordan
+561,Liam McNeeley,liam mcneeley
+562,Keaton Wallace,keaton wallace
+563,Cam Christie,cam christie
+564,Olivier-Maxence Prosper,oliviermaxence prosper
+565,Javon Small,javon small
+566,Ethan Thompson,ethan thompson
+567,Eric Gordon,eric gordon
+568,Kelly Olynyk,kelly olynyk
+569,Antonio Reeves,antonio reeves
+570,Branden Carlson,branden carlson
+571,Asa Newell,asa newell
+572,Gary Payton II,gary payton ii
+573,Keshad Johnson,keshad johnson
+574,James Wiseman,james wiseman
+575,Jamison Battle,jamison battle
+576,Rob Dillingham,rob dillingham
+577,Malaki Branham,malaki branham
+578,Kobe Brown,kobe brown
+579,Taylor Hendricks,taylor hendricks
+580,Tyler Kolek,tyler kolek
+581,Noah Penda,noah penda
+582,Nique Clifford,nique clifford
+583,Nick Richards,nick richards
+584,Julian Strawther,julian strawther
+585,Clint Capela,clint capela
+586,Bones Hyland,bones hyland
+587,Chaz Lanier,chaz lanier
+588,Baylor Scheierman,baylor scheierman
+589,Charles Bassey,charles bassey
+590,Adem Bona,adem bona
+591,Jordan McLaughlin,jordan mclaughlin
+592,Thomas Bryant,thomas bryant
+593,Duop Reath,duop reath
+594,Ousmane Dieng,ousmane dieng
+595,Hugo GonzÃ¡lez,hugo gonzalez
+596,Pete Nance,pete nance
+597,Will Riley,will riley
+598,Moussa Cisse,moussa cisse
+599,John Konchar,john konchar
+600,Mark Sears,mark sears
+601,Ochai Agbaji,ochai agbaji
+602,Riley Minix,riley minix
+603,Monte Morris,monte morris
+604,Jase Richardson,jase richardson
+605,Dalen Terry,dalen terry
+606,Guerschon Yabusele,guerschon yabusele
+607,Jonathan Isaac,jonathan isaac
+608,Julian Phillips,julian phillips
+609,Yanic Konan Niederhauser,yanic konan niederhauser
+610,Jae'Sean Tate,jaesean tate
+611,Xavier Tillman Sr.,xavier tillman sr
+612,Kevon Looney,kevon looney
+613,Gui Santos,gui santos
+614,Yang Hansen,yang hansen
+615,Caleb Houstan,caleb houstan
+616,GG Jackson II,gg jackson ii
+617,Carter Bryant,carter bryant
+618,Elijah Harkless,elijah harkless
+619,Chris Boucher,chris boucher
+620,Javonte Cooke,javonte cooke
+621,Gary Harris,gary harris
+622,Zeke Nnaji,zeke nnaji
+623,Dwight Powell,dwight powell
+624,Orlando Robinson,orlando robinson
+625,Lindy Waters III,lindy waters iii
+626,Luke Travers,luke travers
+627,Devin Carter,devin carter
+628,Anthony Gill,anthony gill
+629,Jeff Green,jeff green
+630,Cody Williams,cody williams
+631,Joan Beringer,joan beringer
+632,Koby Brea,koby brea
+633,JD Davison,jd davison
+634,Rasheer Fleming,rasheer fleming
+635,Johnny Furphy,johnny furphy
+636,Ron Harper Jr.,ron harper jr
+637,Bronny James,bronny james
+638,E.J. Liddell,ej liddell
+639,Kyle Lowry,kyle lowry
+640,Wendell Moore Jr.,wendell moore jr
+641,Jalen Pickett,jalen pickett
+642,Daeqwon Plowden,daeqwon plowden
+643,PJ Hall,pj hall
+644,Maxi Kleber,maxi kleber
+645,Cody Martin,cody martin
+646,Nolan TraorÃ©,nolan traora
+647,Johni Broome,johni broome
+648,Dylan Cardwell,dylan cardwell
+649,Dario Å ariÄ,dario a aria
+650,Jamal Cain,jamal cain
+651,Taelon Peter,taelon peter
+652,Amir Coffey,amir coffey
+653,Tyson Etienne,tyson etienne
+654,Myron Gardner,myron gardner
+655,Nigel Hayes-Davis,nigel hayesdavis
+656,DaRon Holmes,daron holmes
+657,Rayan Rupert,rayan rupert
+658,Khaman Maluach,khaman maluach
+659,Mason Plumlee,mason plumlee
+660,Adou Thiero,adou thiero
+661,Caleb Martin,caleb martin
+662,Drew Peterson,drew peterson
+663,Hunter Sallis,hunter sallis
+664,Johnny Juzang,johnny juzang
+665,Miles Kelly,miles kelly
+666,Jonathan Mogbo,jonathan mogbo
+667,Garrett Temple,garrett temple
+668,Drew Timme,drew timme
+669,Bismack Biyombo,bismack biyombo
+670,Ariel Hukporti,ariel hukporti
+671,Mohamed Diawara,mohamed diawara
+672,Lachlan Olbrich,lachlan olbrich
+673,Amari Williams,amari williams
+674,Pacome Dadiet,pacome dadiet
+675,Hunter Tyson,hunter tyson
+676,Jahmyl Telfort,jahmyl telfort
+677,Tosan Evbuomwan,tosan evbuomwan
+678,Trentyn Flowers,trentyn flowers
+679,Chucky Hepburn,chucky hepburn
+680,Joe Ingles,joe ingles
+681,Kasparas Jakucionis,kasparas jakucionis
+682,Trey Jemison,trey jemison
+683,Christian Koloko,christian koloko
+684,Chris MaÃ±on,chris maaon
+685,Collin Murray-Boyles,collin murrayboyles
+686,T. Shannon,
+687,Anthony Edwards,
+688,C. Boucher,
+689,Herbert Jones,
+690,Jaylen Brown,
+691,Spencer Jones,
+692,Y. Hansen,
+693,Z. LaVine,
+694,Bradley Beal,
+695,David Jones GarcÃ­a,
+696,Christian Braun,
+697,E. Thompson,
+698,H. Sallis,
+699,I. Jones,
+700,J. Konchar,
+701,J. Morant,
+702,Jusuf Nurkic,
+703,M. Branham,
+704,M. Conley,
+705,M. Diabate,
+706,Quinten Post,
+707,Stephen Curry,
+708,T. Maxey,
+709,Tre Mann,
+710,Ayo Dosunmu,
+711,Jabari Smith Jr.,
+712,LaMelo Ball,
+713,Noa Essengue,
+714,Pat Connaughton,
+715,B. Carrington,
+716,Dereck Lively II,
+717,A. Reaves,
+718,B. Hyland,
+719,D. Eubanks,
+720,E. Mobley,
+721,Gary Trent,
+722,K. Ellis,
+723,Luka Doncic,
+724,M. Kleber,
+725,Marcus Smart,
+726,S. Sharpe,
+727,T. Bradley,
+728,T. Salaun,
+729,Larry Nance Jr.,
+730,Sam Merrill,
+731,A. Davis,
+732,A. Lawson,
+733,D. Russell,
+734,J. Battle,
+735,J. Harden,
+736,K. Filipowski,
+737,K. Jakucionis,
+738,N. Batum,
+739,P. Larsson,
+740,R. Harper,
+741,T. Eason,

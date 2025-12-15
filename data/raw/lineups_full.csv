@@ -1,0 +1,11 @@
+﻿team,opponent,starters,may_not_play
+DET,BOS,"['PG\nC. Cunningham', 'SG\nD. Robinson', 'SF\nA. Thompson', 'PF\nTobias Harris', 'C\nJalen Duren']",[]
+BOS,DET,"['PG\nP. Pritchard', 'SG\nDerrick White', 'SF\nJaylen Brown', 'PF\nJordan Walsh', 'C\nNeemias Queta']","['R. Harper (F, Ques)', 'J. Tatum (F, Out)']"
+TOR,MIA,"['PG\nI. Quickley', 'SG\nB. Ingram', 'SF\nOchai Agbaji', 'PF\nS. Barnes', 'C\nJakob Poeltl']","['A. Lawson (G, Ques)', 'J. Battle (F, Prob)', 'RJ Barrett (F, Out)']"
+MIA,TOR,"['PG\nD. Mitchell', 'SG\nTyler Herro', 'SF\nNorman Powell', 'PF\nA. Wiggins', 'C\nBam Adebayo']","['K. Jakucionis (G, Prob)', 'P. Larsson (F, Out)', 'T. Rozier (G, Out)']"
+DAL,UTA,"['PG\nRyan Nembhard', 'SG\nCooper Flagg', 'SF\nP. Washington', 'PF\nA. Davis\nQues', 'C\nD. Gafford\nQues']","['Dante Exum (G, OFS)', 'D. Lively (C, OFS)', 'A. Davis (C, Ques)', 'D. Gafford (C, Ques)', 'K. Irving (G, Out)', 'D. Russell (G, Out)']"
+UTA,DAL,"['PG\nK. George', 'SG\nS. Mykhailiuk', 'SF\nAce Bailey', 'PF\nL. Markkanen', 'C\nK. Filipowski']","['W. Kessler (C, OFS)', 'G. Niang (F, Out)', 'J. Nurkic (C, Out)']"
+HOU,DEN,"['PG\nAmen Thompson', 'SG\nJosh Okogie', 'SF\nKevin Durant', 'PF\nJabari Smith', 'C\nA. Sengun']","['T. Eason (F, Ques)', 'D. Finney-Smith (F, Out)', 'F. VanVleet (G, Out)']"
+DEN,HOU,"['PG\nJamal Murray', 'SG\nC. Johnson', 'SF\nSpencer Jones', 'PF\nPeyton Watson', 'C\nNikola Jokic']","['J. Strawther (F, Ques)', 'C. Braun (G, Out)', 'A. Gordon (F, Out)']"
+MEM,LAC,"['PG\nJa Morant', 'SG\nCedric Coward', 'SF\nJaylen Wells', 'PF\nSanti Aldama', 'C\nJaren Jackson']","['B. Clarke (C, Doubt)', 'Zach Edey (C, Out)', 'Ty Jerome (G, Out)', 'J. Konchar (F, Out)', 'S. Pippen (G, Out)', 'J. Small (G, Out)']"
+LAC,MEM,"['PG\nJ. Harden\nQues', 'SG\nKris Dunn', 'SF\nKawhi Leonard', 'PF\nJohn Collins', 'C\nIvica Zubac']","['B. Beal (G, OFS)', 'N. Batum (F, Ques)', 'J. Harden (G, Ques)', 'D. Jones (F, Out)', 'Chris Paul (G, Out)']"

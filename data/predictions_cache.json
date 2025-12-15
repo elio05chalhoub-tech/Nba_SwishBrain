@@ -1,0 +1,217 @@
+{
+  "predictions": {
+    "DAL-UTA": {
+      "result": {
+        "matchId": "DAL-UTA-1765723975929960000",
+        "teamA": {
+          "id": "7",
+          "name": "Dallas Mavericks",
+          "abbr": "DAL",
+          "logo": "https://cdn.nba.com/logos/nba/1610612742/primary/L/logo.svg",
+          "color": "#00538C"
+        },
+        "teamB": {
+          "id": "29",
+          "name": "Utah Jazz",
+          "abbr": "UTA",
+          "logo": "https://cdn.nba.com/logos/nba/1610612762/primary/L/logo.svg",
+          "color": "#002B5C"
+        },
+        "winner": "UTA",
+        "confidence": 84.3,
+        "scoreA": 119,
+        "scoreB": 132,
+        "totalPoints": 250.6,
+        "bettingAnalysis": {
+          "riskLevel": "Secure",
+          "overUnder": "Lean OVER"
+        },
+        "statsA": {
+          "pts": 119.0,
+          "reb": 40.0,
+          "ast": 33.0,
+          "fg_pct": 48.9,
+          "fg3_pct": 33.300000000000004,
+          "plus_minus": 8.0
+        },
+        "statsB": {
+          "pts": 130.0,
+          "reb": 58.0,
+          "ast": 33.0,
+          "fg_pct": 46.2,
+          "fg3_pct": 36.199999999999996,
+          "plus_minus": 4.0
+        },
+        "injuries": {
+          "teamA": [
+            {
+              "id": 455,
+              "name": "Brandon Williams",
+              "status": "OUT",
+              "pts_avg": 10.4
+            }
+          ],
+          "teamB": []
+        },
+        "impactA": 0.0,
+        "impactB": 0.0,
+        "timestamp": "2025-12-14T14:52:55.930594"
+      },
+      "timestamp": "2025-12-14T14:52:55.930658",
+      "teamA": "DAL",
+      "teamB": "UTA"
+    },
+    "NYK-SAS": {
+      "result": {
+        "matchId": "SAS-NYK-1765798709524991000",
+        "teamA": {
+          "id": "27",
+          "name": "San Antonio Spurs",
+          "abbr": "SAS",
+          "logo": "https://cdn.nba.com/logos/nba/1610612759/primary/L/logo.svg",
+          "color": "#C4CED4"
+        },
+        "teamB": {
+          "id": "20",
+          "name": "New York Knicks",
+          "abbr": "NYK",
+          "logo": "https://cdn.nba.com/logos/nba/1610612752/primary/L/logo.svg",
+          "color": "#006BB6"
+        },
+        "winner": "NYK",
+        "confidence": 92.8,
+        "scoreA": 110,
+        "scoreB": 133,
+        "totalPoints": 243.5,
+        "bettingAnalysis": {
+          "riskLevel": "Secure",
+          "overUnder": "Lean OVER"
+        },
+        "statsA": {
+          "pts": 111.0,
+          "reb": 52.0,
+          "ast": 21.0,
+          "fg_pct": 41.099999999999994,
+          "fg3_pct": 31.0,
+          "plus_minus": 2.0
+        },
+        "statsB": {
+          "pts": 132.0,
+          "reb": 41.0,
+          "ast": 28.0,
+          "fg_pct": 60.699999999999996,
+          "fg3_pct": 35.0,
+          "plus_minus": 12.0
+        },
+        "injuries": {
+          "teamA": [],
+          "teamB": []
+        },
+        "impactA": 0.0,
+        "impactB": 0.0,
+        "timestamp": "2025-12-15T11:38:29.525845"
+      },
+      "timestamp": "2025-12-15T11:38:29.526051",
+      "teamA": "SAS",
+      "teamB": "NYK"
+    },
+    "LAC-MEM": {
+      "result": {
+        "matchId": "MEM-LAC-1765798730120631000",
+        "teamA": {
+          "id": "15",
+          "name": "Memphis Grizzlies",
+          "abbr": "MEM",
+          "logo": "https://cdn.nba.com/logos/nba/1610612763/primary/L/logo.svg",
+          "color": "#5D76A9"
+        },
+        "teamB": {
+          "id": "13",
+          "name": "LA Clippers",
+          "abbr": "LAC",
+          "logo": "https://cdn.nba.com/logos/nba/1610612746/primary/L/logo.svg",
+          "color": "#C8102E"
+        },
+        "winner": "MEM",
+        "confidence": 84.0,
+        "scoreA": 125,
+        "scoreB": 94,
+        "totalPoints": 219.0,
+        "bettingAnalysis": {
+          "riskLevel": "Secure",
+          "overUnder": "Neutral"
+        },
+        "statsA": {
+          "pts": 126.0,
+          "reb": 49.0,
+          "ast": 32.0,
+          "fg_pct": 46.5,
+          "fg3_pct": 46.300000000000004,
+          "plus_minus": -4.0
+        },
+        "statsB": {
+          "pts": 113.0,
+          "reb": 28.0,
+          "ast": 25.0,
+          "fg_pct": 50.0,
+          "fg3_pct": 36.8,
+          "plus_minus": -2.0
+        },
+        "injuries": {
+          "teamA": [
+            {
+              "id": 565,
+              "name": "Javon Small",
+              "status": "OUT",
+              "pts_avg": 4.3
+            },
+            {
+              "id": 354,
+              "name": "Zach Edey",
+              "status": "OUT",
+              "pts_avg": 13.8
+            },
+            {
+              "id": 599,
+              "name": "John Konchar",
+              "status": "OUT",
+              "pts_avg": 3.1
+            }
+          ],
+          "teamB": [
+            {
+              "id": 694,
+              "name": "Bradley Beal",
+              "status": "OUT",
+              "pts_avg": 8.2
+            },
+            {
+              "id": 215,
+              "name": "Chris Paul",
+              "status": "OUT",
+              "pts_avg": 2.9
+            },
+            {
+              "id": 265,
+              "name": "James Harden",
+              "status": "OUT",
+              "pts_avg": 26.5
+            },
+            {
+              "id": 559,
+              "name": "Nicolas Batum",
+              "status": "OUT",
+              "pts_avg": 4.5
+            }
+          ]
+        },
+        "impactA": 1.8,
+        "impactB": 18.8,
+        "timestamp": "2025-12-15T11:38:50.120654"
+      },
+      "timestamp": "2025-12-15T11:38:50.120950",
+      "teamA": "MEM",
+      "teamB": "LAC"
+    }
+  }
+}

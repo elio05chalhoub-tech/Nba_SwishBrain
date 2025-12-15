@@ -1,0 +1,176 @@
+
+> nba-ai-predictor@0.0.0 dev
+> vite
+
+
+  VITE v6.4.1  ready in 286 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://192.168.1.16:3000/
+2:28:03 PM [vite] (client) hmr update /App.tsx
+2:28:04 PM [vite] (client) hmr update /App.tsx
+2:28:08 PM [vite] (client) hmr update /components/Header.tsx
+2:28:12 PM [vite] (client) hmr update /components/Header.tsx
+2:28:29 PM [vite] (client) hmr update /components/Header.tsx
+2:28:40 PM [vite] (client) hmr update /components/Header.tsx
+2:28:42 PM [vite] (client) hmr update /components/Header.tsx
+2:33:52 PM [vite] (client) hmr update /App.tsx
+2:33:52 PM [vite] (client) hmr update /components/LoginModal.tsx
+2:33:52 PM [vite] (client) hmr update /components/Header.tsx
+2:33:52 PM [vite] (client) hmr update /contexts/AuthContext.tsx
+2:35:26 PM [vite] (client) hmr update /components/LoginModal.tsx
+2:35:29 PM [vite] (client) hmr update /components/LoginModal.tsx
+2:35:33 PM [vite] (client) hmr update /components/LoginModal.tsx
+2:35:49 PM [vite] (client) hmr update /components/LoginModal.tsx
+2:39:21 PM [vite] (client) hmr update /contexts/AuthContext.tsx
+2:39:21 PM [vite] (client) hmr invalidate /contexts/AuthContext.tsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+2:39:21 PM [vite] (client) hmr update /App.tsx, /components/Header.tsx, /components/LoginModal.tsx
+2:39:29 PM [vite] (client) hmr update /contexts/AuthContext.tsx
+2:39:29 PM [vite] (client) hmr invalidate /contexts/AuthContext.tsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+2:39:29 PM [vite] (client) hmr update /App.tsx, /components/Header.tsx, /components/LoginModal.tsx
+2:39:51 PM [vite] (client) hmr update /contexts/AuthContext.tsx
+2:39:51 PM [vite] (client) hmr invalidate /contexts/AuthContext.tsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+2:39:51 PM [vite] (client) hmr update /App.tsx, /components/Header.tsx, /components/LoginModal.tsx
+3:35:51 PM [vite] (client) hmr update /components/Standings.tsx
+3:35:55 PM [vite] (client) hmr update /components/Standings.tsx
+3:37:02 PM [vite] (client) hmr update /components/Standings.tsx
+3:37:06 PM [vite] (client) hmr update /components/Standings.tsx
+3:37:49 PM [vite] (client) hmr update /components/Standings.tsx
+3:40:34 PM [vite] (client) hmr update /components/Standings.tsx
+3:40:36 PM [vite] (client) hmr update /components/Standings.tsx
+3:40:37 PM [vite] (client) hmr update /components/Standings.tsx
+3:40:54 PM [vite] (client) hmr update /components/Standings.tsx
+3:50:59 PM [vite] (client) hmr update /components/GameSelector.tsx
+3:51:04 PM [vite] (client) hmr update /components/RecentScores.tsx
+3:51:09 PM [vite] (client) hmr update /components/Standings.tsx
+3:51:31 PM [vite] (client) hmr update /components/RecentScores.tsx
+3:51:31 PM [vite] (client) hmr update /components/Standings.tsx
+3:51:31 PM [vite] (client) hmr update /components/GameSelector.tsx
+3:54:06 PM [vite] (client) hmr update /components/Header.tsx
+3:54:07 PM [vite] (client) hmr update /components/Header.tsx
+3:54:50 PM [vite] (client) hmr update /components/Header.tsx
+3:58:07 PM [vite] (client) hmr update /components/Standings.tsx
+3:58:10 PM [vite] (client) hmr update /components/Standings.tsx
+3:58:11 PM [vite] (client) hmr update /components/Standings.tsx
+3:58:27 PM [vite] (client) hmr update /components/Standings.tsx
+3:58:33 PM [vite] (client) hmr update /components/Standings.tsx
+3:59:11 PM [vite] (client) hmr update /components/Standings.tsx
+4:02:54 PM [vite] (client) hmr update /components/Standings.tsx
+4:02:58 PM [vite] (client) hmr update /components/Standings.tsx
+4:03:00 PM [vite] (client) hmr update /components/Standings.tsx
+4:03:16 PM [vite] (client) hmr update /components/Standings.tsx
+4:03:28 PM [vite] (client) hmr update /components/Standings.tsx
+4:05:36 PM [vite] (client) hmr update /components/Standings.tsx
+4:15:21 PM [vite] (client) hmr update /components/Standings.tsx
+4:15:53 PM [vite] (client) hmr update /components/Standings.tsx
+4:18:57 PM [vite] (client) hmr update /components/Header.tsx
+4:19:04 PM [vite] (client) hmr update /components/Header.tsx
+4:19:28 PM [vite] (client) hmr update /components/Header.tsx
+4:20:28 PM [vite] (client) hmr update /components/Header.tsx
+4:20:41 PM [vite] (client) hmr update /components/Header.tsx
+4:21:26 PM [vite] (client) hmr update /components/Header.tsx
+4:27:19 PM [vite] (client) hmr update /components/Header.tsx
+4:27:21 PM [vite] (client) hmr update /components/Header.tsx
+4:27:55 PM [vite] (client) hmr update /components/Header.tsx
+4:27:57 PM [vite] (client) hmr update /App.tsx
+4:28:02 PM [vite] (client) hmr update /App.tsx
+4:28:07 PM [vite] (client) hmr update /App.tsx
+4:28:07 PM [vite] Internal server error: Failed to resolve import "./components/HistoryPage" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ola/Downloads/an-nba 5/nba-ai-predictor/App.tsx:6:24
+  6  |  import News from "./components/News";
+  7  |  import PredictionPage from "./components/PredictionPage";
+  8  |  import HistoryPage from "./components/HistoryPage";
+     |                           ^
+  9  |  import Footer from "./components/Footer";
+  10 |  import BasketballLoader from "./components/BasketballLoader";
+      at TransformPluginContext._formatLog (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 6)
+      at async TransformPluginContext.transform (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+      at async viteTransformMiddleware (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:37254:24)
+4:28:45 PM [vite] (client) page reload components/HistoryPage.tsx
+4:29:03 PM [vite] (client) hmr update /App.tsx, /components/News.tsx, /components/GameSelector.tsx
+4:29:06 PM [vite] (client) hmr update /App.tsx
+4:29:15 PM [vite] (client) hmr update /App.tsx
+4:31:36 PM [vite] (client) hmr update /components/Header.tsx
+4:31:42 PM [vite] (client) hmr update /components/Header.tsx
+4:32:43 PM [vite] (client) hmr update /App.tsx
+4:32:43 PM [vite] (client) hmr update /components/Header.tsx
+4:32:43 PM [vite] (client) hmr update /components/HistoryPage.tsx
+4:32:43 PM [vite] (client) hmr update /App.tsx, /components/News.tsx, /components/GameSelector.tsx
+4:43:33 PM [vite] (client) hmr update /components/HistoryPage.tsx
+4:45:39 PM [vite] (client) hmr update /components/HistoryPage.tsx
+5:08:06 PM [vite] (client) hmr update /components/LoginModal.tsx
+5:08:10 PM [vite] (client) hmr update /components/LoginModal.tsx
+5:08:13 PM [vite] (client) hmr update /components/LoginModal.tsx
+5:08:16 PM [vite] (client) hmr update /components/LoginModal.tsx
+5:08:38 PM [vite] (client) hmr update /components/LoginModal.tsx
+5:08:42 PM [vite] (client) hmr update /components/LoginModal.tsx
+5:09:13 PM [vite] (client) hmr update /components/LoginModal.tsx
+5:12:44 PM [vite] (client) hmr update /components/Header.tsx
+5:14:29 PM [vite] (client) hmr update /components/Header.tsx
+5:26:26 PM [vite] (client) hmr update /components/Header.tsx
+5:26:28 PM [vite] (client) hmr update /components/Header.tsx
+5:26:32 PM [vite] (client) hmr update /components/Header.tsx
+5:26:37 PM [vite] (client) hmr update /App.tsx
+5:26:39 PM [vite] (client) hmr update /App.tsx
+5:26:58 PM [vite] (client) hmr update /App.tsx
+5:26:58 PM [vite] Internal server error: Failed to resolve import "./components/HomePage" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ola/Downloads/an-nba 5/nba-ai-predictor/App.tsx:3:21
+  3  |  import { useState } from "react";
+  4  |  import Header from "./components/Header";
+  5  |  import HomePage from "./components/HomePage";
+     |                        ^
+  6  |  import GameSelector from "./components/GameSelector";
+  7  |  import News from "./components/News";
+      at TransformPluginContext._formatLog (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+      at async viteTransformMiddleware (file:///Users/ola/Downloads/an-nba%205/nba-ai-predictor/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:37254:24)
+5:27:48 PM [vite] (client) page reload components/HomePage.tsx
+5:30:02 PM [vite] (client) hmr update /App.tsx
+5:31:51 PM [vite] (client) hmr update /components/HomePage.tsx
+5:31:51 PM [vite] (client) hmr update /components/Header.tsx
+5:31:51 PM [vite] (client) hmr update /App.tsx
+5:40:02 PM [vite] (client) hmr update /components/HomePage.tsx
+5:40:03 PM [vite] (client) hmr update /components/HomePage.tsx
+5:40:07 PM [vite] (client) hmr update /components/HomePage.tsx
+5:40:11 PM [vite] (client) hmr update /App.tsx
+5:40:16 PM [vite] (client) hmr update /App.tsx
+5:40:18 PM [vite] (client) hmr update /App.tsx
+5:40:21 PM [vite] (client) hmr update /App.tsx
+5:40:48 PM [vite] (client) hmr update /components/LoginModal.tsx
+5:41:04 PM [vite] (client) hmr update /App.tsx
+5:41:04 PM [vite] (client) hmr update /components/HomePage.tsx
+5:41:04 PM [vite] (client) hmr update /components/LoginModal.tsx
+5:49:22 PM [vite] (client) hmr update /contexts/AuthContext.tsx
+5:49:22 PM [vite] (client) hmr invalidate /contexts/AuthContext.tsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+5:49:22 PM [vite] (client) hmr update /App.tsx, /components/Header.tsx, /components/LoginModal.tsx, /components/HistoryPage.tsx, /components/HomePage.tsx
+5:49:27 PM [vite] (client) hmr update /contexts/AuthContext.tsx
+5:49:27 PM [vite] (client) hmr invalidate /contexts/AuthContext.tsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+5:49:27 PM [vite] (client) hmr update /App.tsx, /components/Header.tsx, /components/LoginModal.tsx, /components/HistoryPage.tsx, /components/HomePage.tsx
+5:49:33 PM [vite] (client) hmr update /App.tsx
+5:49:35 PM [vite] (client) hmr update /App.tsx
+5:49:39 PM [vite] (client) hmr update /App.tsx
+5:49:41 PM [vite] (client) hmr update /components/Header.tsx
+5:49:45 PM [vite] (client) hmr update /components/Header.tsx
+5:49:49 PM [vite] (client) hmr update /components/Header.tsx
+5:50:53 PM [vite] (client) hmr update /contexts/AuthContext.tsx
+5:50:53 PM [vite] (client) hmr update /components/Header.tsx
+5:50:53 PM [vite] (client) hmr update /App.tsx
+5:50:53 PM [vite] (client) hmr update /components/ProfilePage.tsx
+5:50:53 PM [vite] (client) hmr invalidate /contexts/AuthContext.tsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+5:50:53 PM [vite] (client) hmr update /App.tsx, /components/Header.tsx, /components/LoginModal.tsx, /components/HistoryPage.tsx, /components/HomePage.tsx, /components/ProfilePage.tsx
